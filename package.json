@@ -1,0 +1,8 @@
+{
+  "name": "guys-label",
+  "version": "1.0.0",
+  "description": "Guys label AIGC 作品展示站",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
